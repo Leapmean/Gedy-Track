@@ -1,9 +1,13 @@
-import React from 'react'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import LandingPage from "./page/LandingPage";
 
 export default function App() {
   return (
-    <h1 className="text-3xl font-bold text-blue-600 p-6">
-      Tailwind is working
-    </h1>
-  )
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        {/* add /login, /signup, /discover ... as you build them */}
+      </Routes>
+    </BrowserRouter>
+  );
 }

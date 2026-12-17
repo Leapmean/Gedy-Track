@@ -1,0 +1,53 @@
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  /* Core brand */
+  --color-cream: #F7F4E9;
+  --color-ink: #192B22;
+  --color-plum: #173D2D;
+  --color-sand: #E9E5D6;
+  --color-line: #D9DDCF;
+
+  /* pop-up color */
+
+  --color-orange:#ed7a32;
+  --color-orange-rizz:#dc4900;
+  --color-orange-mature:#6c3215;
+  
+
+  /* Green identity */
+  --color-deep-green: #315B43;
+  --color-sage: #82966A;
+  --color-green-warm: #A5B58A;
+  --color-yellow-green: #C4CF91;
+
+  /* Neutral backgrounds */
+  --color-leaf: #E9EDDF;
+  --color-leaf-deep: #D4DDC7;
+
+  --color-yellow: #E5D8C4;
+  --color-yellow-deep: #D2BFA0;
+
+  --color-butter: #E9E7C9;
+  --color-butter-deep: #D8DCA7;
+
+  /* Typography */
+  --font-display: "Fraunces", serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-heading: "Plus Jakarta Sans", sans-serif;
+
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-plum;
+  }
+}
