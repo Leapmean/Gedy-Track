@@ -14,11 +14,9 @@ export default function Footer(){
             <div className="flex justify-end gap-[clamp(10px,3vw,20px)] items-center">
                 <a href="#About" className="hover:bg-yellow-green p-[clamp(4px,3vw,8px)] rounded-[10px]">About</a>
                 <a href="#world-activity" className="hover:bg-yellow-green p-[clamp(4px,3vw,8px)] rounded-[10px]">Event</a>
-                <button to="/" className="hover:bg-yellow-green p-[clamp(4px,3vw,8px)] rounded-[10px]">Sign In</button>
-                <button to="/" className="bg-orange-rizz text-leaf hover:bg-orange-mature  p-[clamp(4px,3vw,8px)] rounded-[10px]">Sign Up</button>
+                <Link to="/Signin" className="hover:bg-yellow-green p-[clamp(4px,3vw,8px)] rounded-[10px]">Sign In</Link>
+                <Link to="/Signup" className="bg-orange-rizz text-leaf hover:bg-orange-mature  p-[clamp(4px,3vw,8px)] rounded-[10px]">Sign Up</Link>
             </div>
-            
-        
         </footer>
     )
 }

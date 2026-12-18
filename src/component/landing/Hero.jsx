@@ -20,12 +20,10 @@ export default function Hero() {
                 </p>
                 {/* Buttons */}
                 <div className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start ">
-                    <Link to="/activities" className="group inline-flex items-center gap-3 rounded-full bg-orange-rizz px-6 py-3 text-sm font-semibold text-sand shadow-md shadow-plum/15 transition-all duration-300 hover:-translate-y-1 hover:bg-orange hover:shadow-lg">
-                        Explore Activities
-                        <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-                    </Link>
-                    <Link to="/login" className="rounded-full border border-plum/15 bg-leaf hover:bg-sage hover:text-leaf px-6 py-3 text-sm font-display text-plum transition-all duration-300 hover:-translate-y-1">
-                        Sign In
+                    <a href="#world-activity" className="group inline-flex items-center gap-3 rounded-full bg-orange-rizz px-6 py-3 text-sm font-semibold text-sand shadow-md shadow-plum/15 transition-all duration-300 hover:-translate-y-1 hover:bg-orange hover:shadow-lg">
+                        Explore Activities</a>
+                    <Link to="/Signup" className="rounded-full border border-plum/15 bg-leaf hover:bg-sage hover:text-leaf px-6 py-3 text-sm font-display text-plum transition-all duration-300 hover:-translate-y-1">
+                        Join Us
                     </Link>
                 </div>
 
@@ -57,8 +55,8 @@ export default function Hero() {
                     <div className="absolute bottom-0 right-0 rounded-2xl bg-[#E9E5D6] px-5 py-4 text-[#173D2D] shadow-xl -rotate-6 animate-[float_4s_ease-in-out_infinite]">
                             <p className="text-xs font-bold uppercase tracking-widest">Your next chapter</p>
                             <p className="font-display text-xl font-bold">Starts here.</p>
-                        </div>
                     </div>
+            </div>
                 
         </section>
     );

@@ -9,7 +9,7 @@ export default function LandingPage(){
     return(
         <div className="bg-cream min-h-screen">
             <NavBar />
-            <main className="mx-auto max-w-6xl space-y-10 px-4 py-6 sm:space-y-14 sm:px-6 sm:py-8">
+            <main className="mx-auto max-w-6xl space-y-10 px-1 py-6 sm:space-y-14 sm:px-1 sm:py-8">
             <Hero />
             <FeatureCard />
             <About />
