@@ -12,8 +12,8 @@ export default function LandingPage(){
             <main className="mx-auto max-w-6xl space-y-10 px-1 py-6 sm:space-y-14 sm:px-1 sm:py-8">
             <Hero />
             <FeatureCard />
-            <About />
             <WorldActivity />
+            <About />
             </main>
 
             <Footer />
