@@ -15,10 +15,7 @@ export default function LandingPage(){
             <WorldActivity />
             <About />
             </main>
-
             <Footer />
-        
-
         </div>
     )
 }
