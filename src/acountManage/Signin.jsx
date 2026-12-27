@@ -27,6 +27,7 @@ export default function SignIn(){
         let newErrors = {};
         Object.entries(formData).forEach(([name, value]) =>{
             if (!value.trim()){
+                localStorage.setItem("gedyUsername", formData.username.trim());
                 newErrors[name] = "This field is reqired!";
             }
         });
@@ -34,9 +35,11 @@ export default function SignIn(){
         setErrors(newErrors);
 
         if (Object.keys(newErrors).length === 0) {
-        navigate("/"); 
+            localStorage.setItem("gedyUsername", formData.username.trim());
+            navigate("/Home"); 
+        }
     }
-    }
+    
 
     const labelStylye = "mb-2 block text-sm font-bold text-sand/80 capitalize"
 

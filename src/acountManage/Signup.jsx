@@ -48,8 +48,9 @@ export default function SignUp(){
         setErrors(newErrors);
 
         if (Object.keys(newErrors).length === 0) {
-        navigate("/"); 
-    }
+            localStorage.setItem("gedyUsername", formData.username.trim());
+            navigate("/Home"); 
+        }
     }
 
     const labelStylye = "mb-2 block text-sm font-bold text-sand/80 capitalize"
